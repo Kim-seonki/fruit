@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/fruit/static/css/main.d4cb2a51.css",
+    "main.js": "/fruit/static/js/main.55fce092.js",
+    "static/js/453.1d4a1cc5.chunk.js": "/fruit/static/js/453.1d4a1cc5.chunk.js",
+    "static/media/slider.jpg": "/fruit/static/media/slider.54cc2d2774b480638c2b.jpg",
+    "index.html": "/fruit/index.html",
+    "main.d4cb2a51.css.map": "/fruit/static/css/main.d4cb2a51.css.map",
+    "main.55fce092.js.map": "/fruit/static/js/main.55fce092.js.map",
+    "453.1d4a1cc5.chunk.js.map": "/fruit/static/js/453.1d4a1cc5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d4cb2a51.css",
+    "static/js/main.55fce092.js"
+  ]
+}
